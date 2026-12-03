@@ -1,0 +1,9 @@
+# 用户运行数据与每日自动备份
+sticky_todo_data.json
+backups/
+
+# 编译产物与临时构建文件
+*.exe
+*.ico
+*.pdb
+build/
